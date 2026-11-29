@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9003d602-7850-47f1-a75b-77b0f297cde5",
+  "path": "frontend-slides",
+  "path_key": "frontend-slides",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "zarazhangrui/frontend-slides/frontend-slides",
+    "subpath": "plugins\\frontend-slides\\skills\\frontend-slides",
+    "branch": null
+  }
+}
